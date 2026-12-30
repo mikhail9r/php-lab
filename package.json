@@ -1,0 +1,41 @@
+{
+  "name": "php-lab-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Интерактивный курс PHP в браузере. 20 заданий с проверкой на PHP.wasm.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "vite",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "build": "tsc --noEmit && vite build && node scripts/licenses.mjs && node scripts/verify-build.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@php-wasm/universal": "3.1.72",
+    "@php-wasm/web-8-4": "3.1.72",
+    "@codemirror/lang-php": "^6.0.2",
+    "@codemirror/state": "^6.5.2",
+    "@codemirror/view": "^6.38.1",
+    "@codemirror/commands": "^6.8.1",
+    "codemirror": "^6.0.2",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@fontsource-variable/onest": "^5.3.2",
+    "lucide-react": "^1.94.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "@codemirror/language": "^6.13.1",
+    "@lezer/highlight": "^1.2.5"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "~5.9.3",
+    "vite": "^8.4.5"
+  }
+}

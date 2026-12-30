@@ -1,0 +1,20 @@
+:root {
+  --space-1:4px;
+  --space-2:8px;
+  --space-3:12px;
+  --space-4:16px;
+  --space-5:20px;
+  --space-6:24px;
+  --section-space:clamp(31px,4.8vh,54px);
+  --display:clamp(1.95rem,2.7vw,2.4rem);
+  --heading:1.44rem;
+  --small:.845rem;
+  --control-height:36px;
+  --radius:7px;
+  --icon:18px;
+  --speed:150ms;
+  --floating-shadow:0 14px 50px #0003;
+}
+@media(max-width:760px) {
+  :root { --display:1.74rem; --heading:1.22rem; --small:.81rem }
+}
